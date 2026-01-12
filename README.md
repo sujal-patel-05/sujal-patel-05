@@ -7,12 +7,12 @@
 <p align="center">
 🎓 MSc Big Data Analytics Student <br>
 💼 Data Science Intern @ <b>PetPooja</b> <br>
-🏏 Cricket Enthusiast | AI-powered Sports Analytics
+🏏 Cricket Enthusiast 
 </p>
 
 ---
 
-## 🧠 About Me
+## About Me
 
 I’m **Sujal Patel**, a data-driven problem solver passionate about **analytics, machine learning, and AI-powered systems**.  
 I enjoy building **real-world, production-ready applications** where data meets decision-making.
@@ -21,7 +21,7 @@ I bring together:
 -  Strong **data analytics & statistical thinking**
 -  Practical **machine learning & AI**
 -  A focused niche in **cricket & sports analytics**
--  A builder mindset — *learn by doing*
+-  A builder mindset *learn by doing*
 
 ---
 
@@ -92,7 +92,7 @@ https://huggingface.co/spaces/sujal05/ai-cricket-analyst
 
 **Tech:** Python · Machine Learning 
 
-### 🧘 ZenFit – AI Health & Fitness Platform
+###  ZenFit – AI Health & Fitness Platform
 > A full-stack AI-enabled fitness web application designed to improve user health outcomes.
 
 **Key Features**
@@ -108,16 +108,16 @@ https://huggingface.co/spaces/sujal05/ai-cricket-analyst
 
 ## 📌 Currently Exploring
 
-- 📈 Advanced Machine Learning  
-- 🏏 Sports analytics & prediction models  
-- 🤖 AI-driven decision support systems  
-- 💼 Preparing for Data Analyst / AI-ML Engineer roles  
+-  Advanced Machine Learning  
+-  Sports analytics & prediction models  
+-  AI-driven decision support systems  
+-  Preparing for Data Scientist / AI-ML Engineer roles  
 
 ---
 
 ## 🎯 Career Vision
 
-To grow as a **Data Analyst / AI-ML Engineer**, building intelligent, data-driven solutions with real-world impact — especially in **sports, analytics, and AI-powered platforms**.
+To grow as a **Data Scientist / AI-ML Engineer**, building intelligent, data-driven solutions with real-world impact — especially in **sports, analytics, and AI-powered platforms**.
 
 ---
 
