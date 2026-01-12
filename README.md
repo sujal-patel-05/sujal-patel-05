@@ -18,14 +18,14 @@ I’m **Sujal Patel**, a data-driven problem solver passionate about **analytics
 I enjoy building **real-world, production-ready applications** where data meets decision-making.
 
 I bring together:
-- 📊 Strong **data analytics & statistical thinking**
-- 🤖 Practical **machine learning & AI**
-- 🏏 A focused niche in **cricket & sports analytics**
-- 🛠️ A builder mindset — *learn by doing*
+-  Strong **data analytics & statistical thinking**
+-  Practical **machine learning & AI**
+-  A focused niche in **cricket & sports analytics**
+-  A builder mindset — *learn by doing*
 
 ---
 
-## 💼 Experience
+##  Experience
 
 **🔹 Data Science Intern – PetPooja (Current)**  
 - Working on real-world data science problems  
