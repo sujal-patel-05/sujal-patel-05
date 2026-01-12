@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sujal Patel</h1>
+<h1 align="center">Hello there, I'm Sujal Patel</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Data+Analytics+%7C+AI+%7C+Machine+Learning;Cricket+Enthusiast+%7C+Sports+Analytics;Turning+Data+Into+Decisions" />
